@@ -29,7 +29,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/mikeoliphant/neural-amp-modeler-lv2
-        tag: v0.2.4
-        commit: 27eabc746112d6d02fc2413ea3bd7ae3768dba0d
+        tag: v0.2.5
+        commit: e9a4e4ad12f3464fe6f3bf8583ea2a03854cb460
       - type: file
         path: org.freedesktop.LinuxAudio.Plugins.NeuralAmpModeler.metainfo.xml
